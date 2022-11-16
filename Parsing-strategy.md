@@ -3,6 +3,8 @@
 Articles:
 - https://eli.thegreenplace.net/2010/01/02/top-down-operator-precedence-parsing
 - https://engineering.desmos.com/articles/pratt-parser/
+- https://matklad.github.io/2020/04/13/simple-but-powerful-pratt-parsing.html
+- https://abarker.github.io/typped/pratt_parsing_intro.html
 
 Repos:
 - https://github.com/gliese1337/PrattParser.js
