@@ -13,3 +13,5 @@ Repos:
 - https://github.com/jasonsbarr/pratt-generator
 - https://github.com/stagas/minipratt-js
 - https://github.com/stagas/tinypratt
+- https://github.com/JacksonKearl/PrattParse
+- https://github.com/desmosinc/pratt-parser-blog-code
